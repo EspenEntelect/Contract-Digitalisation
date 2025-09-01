@@ -1,0 +1,21 @@
+#select-filter-section {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+@media screen and (max-width: 1300px) {
+  #select-filter-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+
+    & .filter-select-container {
+    }
+
+    & .filter-select {
+      width: 100%;
+    }
+  }
+}

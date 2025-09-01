@@ -1,0 +1,52 @@
+trigger:
+- '*'
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  - name: solution
+    value: '**/*.sln'
+  - name: contractDigitalisationApiProject
+    value: '**.*proj'
+  - name: buildPlatform
+    value: 'AnyCPU'
+
+steps:
+- task: NuGetToolInstaller@1
+
+- task: NuGetCommand@2
+  inputs:
+    restoreSolution: '$(solution)'
+
+- task: VSBuild@1
+  displayName: 'Build Solution'
+  inputs:
+    solution: '$(contractDigitalisationApiProject)'
+    msbuildArgs: '/p:DeployOnBuild=true /p:WebPublishMethod=Package /p:PackageAsSingleFile=true /p:SkipInvalidConfigurations=true /p:PackageLocation="$(build.artifactStagingDirectory)"'
+    platform: '$(buildPlatform)'
+    configuration: 'release'
+
+# Run tests using the VsTest task
+# - task: VsTest@2
+  # displayName: 'Run diamondData Api Unit Tests'
+  # inputs:
+    # testSelector: 'testAssemblies'
+    # testAssemblyVer2: '**/DiamondDataApi.Tests/bin/**/DiamondDataApi.Tests.dll'  # Adjust the pattern to match your test DLLs
+    # searchFolder: '$(System.DefaultWorkingDirectory)'
+    # resultsFolder: '$(Agent.TempDirectory)/TestResults'
+  # continueOnError: true  # Continue pipeline even if tests fail
+
+# # Optionally publish the test results manually
+# - task: PublishTestResults@2
+  # displayName: 'Publish Unit Tests Results'
+  # inputs:
+    # testResultsFiles: '$(Agent.TempDirectory)/TestResults/*.trx'
+    # failTaskOnFailedTests: false  # Don't fail the pipeline on test failures
+
+# - task: PublishBuildArtifacts@1
+  # displayName: 'Save Test Run Artifacts'
+  # inputs:
+    # pathToPublish: '$(Agent.TempDirectory)/TestResults'
+    # ArtifactName: 'testResults'
+    # publishLocation: 'Container'

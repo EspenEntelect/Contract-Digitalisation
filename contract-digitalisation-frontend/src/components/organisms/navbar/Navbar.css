@@ -1,0 +1,16 @@
+#ccba-logo {
+  margin-right: 3rem;
+}
+
+/* TODO find the class names for these components */
+.css-gdruyp-MuiDrawer-docked .MuiDrawer-paper,
+.css-4raej3-MuiDrawer-docked .MuiDrawer-paper {
+  background-color: var(--background-colour-2);
+}
+
+@media screen and (max-width: 768px) {
+  #account-circle,
+  #account-circle-button {
+    display: none;
+  }
+}

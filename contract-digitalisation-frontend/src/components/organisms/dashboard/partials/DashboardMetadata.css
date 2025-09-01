@@ -1,0 +1,117 @@
+#dashboard-metadata-section {
+  padding: 1rem 2rem 0.5rem;
+  border-radius: var(--border-radius);
+  background-color: var(--background-colour-2);
+  display: flex;
+  flex-wrap: wrap;
+  padding: 1rem;
+
+  & #dashboard-contract-counter {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+
+    & p:first-child {
+      margin: 0;
+      font-weight: 500;
+      font-size: 20px;
+      color: white;
+    }
+
+    & .metadata-main-counter {
+      margin: 0;
+      font-size: 34px;
+      font-weight: 400;
+    }
+  }
+
+  & #dashboard-metadata-items {
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    /* TODO bug at 993px when resising using the transition */
+    transition: 0.3s ease;
+
+    & p:first-child {
+      margin: 0;
+      font-size: 16px;
+      color: white;
+    }
+
+    & svg {
+      color: white;
+      font-size: 24px;
+      margin: 0 auto;
+    }
+  }
+
+  .dashboard-metadata-item {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+
+    & div {
+      display: flex;
+      flex-direction: column;
+
+      & .metadata-label {
+        margin: 0;
+        color: white;
+        font-size: 16px;
+      }
+    }
+
+    & .metadata-counter {
+      margin: 0;
+      font-size: 20px;
+      color: white;
+    }
+  }
+}
+
+@media screen and (max-width: 992px) {
+  #dashboard-metadata-section {
+    flex-direction: row;
+
+    & #dashboard-contract-counter {
+      width: 30%;
+    }
+
+    & #dashboard-metadata-items {
+      width: 70%;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #dashboard-metadata-section {
+    flex-direction: row;
+    height: 152px;
+    gap: 0.5rem;
+
+    & #dashboard-contract-counter {
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+
+      & p:last-child {
+        font-weight: 500;
+        font-size: 24px;
+        margin: 0 0 0 1rem;
+        padding: 0;
+      }
+    }
+
+    & #dashboard-metadata-items {
+      width: 100%;
+
+      & .metadata-label {
+        font-size: 14px;
+      }
+    }
+  }
+}

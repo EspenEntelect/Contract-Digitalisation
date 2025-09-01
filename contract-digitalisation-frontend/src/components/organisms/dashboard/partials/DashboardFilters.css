@@ -1,0 +1,33 @@
+.dashboard-content-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1rem 0.5rem 1rem;
+  gap: 2rem;
+  transition: 0.3s ease;
+}
+
+.create-contract {
+  width: 189px;
+  height: 40px;
+  font-size: 13px;
+  /* to override mui padding */
+  padding: 0 !important; 
+
+  /* TODO find the mui class for this element */
+  & .css-1umw9bq-MuiSvgIcon-root {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .dashboard-content-header {
+    flex-direction: column;
+  }
+
+  .create-contract {
+    width: 100%;
+    height: 30px;
+  }
+}

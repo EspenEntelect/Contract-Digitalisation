@@ -1,0 +1,21 @@
+:root {
+  --border-radius: 16px;
+  --background-colour-1: #121212;
+  --background-colour-2: #1e1e1e;
+
+  --primary-colour: ;
+  --secondary-colour: #FFFFFF8F;
+
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--background-colour-1);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

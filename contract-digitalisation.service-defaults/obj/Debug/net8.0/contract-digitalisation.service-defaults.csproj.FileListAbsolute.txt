@@ -1,0 +1,12 @@
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\bin\Debug\net8.0\contract-digitalisation.service-defaults.deps.json
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\bin\Debug\net8.0\contract-digitalisation.service-defaults.dll
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\bin\Debug\net8.0\contract-digitalisation.service-defaults.pdb
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\contract-digitalisation.service-defaults.csproj.AssemblyReference.cache
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\contract-digitalisation.service-defaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\contract-digitalisation.service-defaults.AssemblyInfoInputs.cache
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\contract-digitalisation.service-defaults.AssemblyInfo.cs
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\contract-digitalisation.service-defaults.csproj.CoreCompileInputs.cache
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\contract-digitalisation.service-defaults.dll
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\refint\contract-digitalisation.service-defaults.dll
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\contract-digitalisation.service-defaults.pdb
+C:\Development\Projects\HORECA\Contract Digitalisation\contract-digitalisation.service-defaults\obj\Debug\net8.0\ref\contract-digitalisation.service-defaults.dll
